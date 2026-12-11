@@ -24,7 +24,7 @@ const dossies = await getCollection('biblioteca');
 const artigos = await getCollection('artigos');
 const passagens = await getCollection('passagens');
 
-const site = Astro.site ?? new URL('https://altaculturapopular.online');
+const site = Astro.site ?? new URL('https://syntopicon.com.br');
 const url = new URL(`/biblia/canon/${id}/`, site).href;
 
 const doCanon = livrosDoCanon(id as never);

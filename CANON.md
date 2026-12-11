@@ -401,7 +401,7 @@ de esperar a cota abrir.
   projeto vinculado (`siteId` `e6a7df66-1964-40f5-8869-5f209db515ab`).
 - **Privacidade: decisão do usuário em 15/set/2026 — segue privado, também no domínio próprio.**
   O mecanismo está ligado em **todos os contextos** (`password_context: all`, `sso_login: true`,
-  `sso_login_context: all` no site): a URL `netlify.app` **e** `altaculturapopular.online`
+  `sso_login_context: all` no site): a URL `netlify.app` **e** `syntopicon.com.br`
   respondem 401, o índice de busca e as 73 imagens sociais sobem junto mas ficam atrás da
   parede, e nada é indexável por buscador. Consequência assumida: eu não consigo verificar o
   conteúdo publicado de fora — a verificação continua sendo o `dist` local + o manifesto do

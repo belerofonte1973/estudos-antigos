@@ -2,7 +2,7 @@
 # Criado em 23/09/2026 na migração Netlify -> GitHub Pages (créditos Netlify
 # esgotados: "Account credit usage exceeded"). Build idêntico ao local:
 # astro build + pagefind, Node 24, publicação via actions/deploy-pages.
-# O domínio altaculturapopular.online aponta para este Pages via DNS (Hostinger).
+# O domínio syntopicon.com.br aponta para este Pages via DNS (Hostinger).
 
 name: Deploy para GitHub Pages
 

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://altaculturapopular.online/sitemap-index.xml
+Sitemap: https://syntopicon.com.br/sitemap-index.xml

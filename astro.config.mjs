@@ -20,7 +20,7 @@ import remarkLinguasAntigas from './src/plugins/remark-linguas-antigas.mjs';
 // e as URLs de imagem social de todo o site de uma vez — os `Astro.site ??
 // 'https://…'` espalhados nos componentes são só fallback para quando este
 // campo não está definido.
-export const SITE = 'https://altaculturapopular.online';
+export const SITE = 'https://syntopicon.com.br';
 
 export default defineConfig({
 	site: SITE,
